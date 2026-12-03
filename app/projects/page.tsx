@@ -6,6 +6,7 @@ import ProjectsComponent from "@/components/projects/ProjectsComponent";
 const PROJECTS_QUERY = `*[
   _type == "project"
   && defined(slug.current)
+  && isActive != false
 ]|order(publishedAt desc)[0...12]{_id, title, description, slug, category->{ title, slug, description }, featuredImage, body, github, liveUrl, appStoreUrl, technologies, featured, isOther, publishedAt}`;
 
 const options = { next: { revalidate: 30 } };

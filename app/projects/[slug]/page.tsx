@@ -16,7 +16,7 @@ import {
   getPlatformTitle,
 } from "@/lib/platform";
 
-const PROJECT_QUERY = `*[_type == "project" && slug.current == $slug][0]{_id, title, description, slug, category->{ title, slug, description }, featuredImage, images, body, github, liveUrl, appStoreUrl, technologies}`;
+const PROJECT_QUERY = `*[_type == "project" && slug.current == $slug && isActive != false][0]{_id, title, description, slug, category->{ title, slug, description }, featuredImage, images, body, github, liveUrl, appStoreUrl, technologies}`;
 
 const options = { next: { revalidate: 30 } };
 
