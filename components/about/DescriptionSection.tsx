@@ -9,28 +9,26 @@ export default function DescriptionSection() {
         A working record.
       </p>
       <p className="text-sub leading-relaxed">
-        I&apos;m a Software Engineer and currently a Senior Software Engineer at
-        C4DLab (University of Nairobi). I work across frontend, mobile, and
-        backend stacks with strong expertise in TypeScript, React, Next.js,
-        React Native, Node.js, Flutter, and Python. I build scalable,
-        production-ready systems with clean architecture and strong UX
-        foundations.
+        I&apos;m a full-stack software engineer with 4+ years of experience
+        building and shipping production applications across healthcare, civic
+        tech, and research environments. I work primarily in TypeScript,
+        Node.js, Python, and React/Next.js, with a track record of taking
+        projects from early scoping through to deployment and documentation.
       </p>
       <p className="text-sub leading-relaxed mt-4">
-        At C4DLab, I build full-stack solutions for research and innovation
-        initiatives, working directly with stakeholders to define requirements,
-        scope features, and ship production-grade software.
+        I&apos;m currently Technical Lead at Harmony Family Care, leading the
+        build of an AI-native care platform for a home care agency in Washington
+        State, on Next.js, FastAPI, PostgreSQL and Azure.
       </p>
       <p className="text-sub leading-relaxed mt-4">
-        Previously, at Nurture Connect, I drove the design and delivery of
-        user-focused digital products from concept to deployment. I also led
-        frontend and mobile engineering at MONOS, delivering systems used
-        globally across education and commerce.
+        Before that, I led software engineering for healthcare products at
+        Nurture Connect, built and ran program websites at C4DLab (University of
+        Nairobi), and led frontend development at MONOS.
       </p>
       <p className="text-sub leading-relaxed mt-4">
-        I work extensively with cloud infrastructure and DevOps practices and
-        I&apos;m continually sharpening these skills through complex deployments
-        and certification (AWS Certified Solutions Architect).
+        I have worked in small teams and independently, and I&apos;m comfortable
+        owning a problem end-to-end. I&apos;m an AWS Certified Solutions
+        Architect – Associate.
       </p>
     </section>
   );
