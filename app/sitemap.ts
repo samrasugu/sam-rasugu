@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import { client } from "./sanity/client";
 
-const PROJECT_SLUGS_QUERY = `*[_type == "project" && defined(slug.current)]{ "slug": slug.current, publishedAt }`;
+const PROJECT_SLUGS_QUERY = `*[_type == "project" && defined(slug.current) && isActive != false]{ "slug": slug.current, publishedAt }`;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = "https://samrasugu.com";
