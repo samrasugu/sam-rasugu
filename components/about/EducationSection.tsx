@@ -26,10 +26,18 @@ const EducationSection: React.FC = () => {
     },
   ];
 
+  const certifications = [
+    "AWS Certified Solutions Architect – Associate (February 2024)",
+    "AWS Certified Cloud Practitioner (October 2023)",
+    "Odoo 19 Functional Certification",
+  ];
+
   return (
     <section className="md:pb-12 pt-8 border-t border-line">
       <p className="eyebrow mb-2">No. 04</p>
-      <h1 className="font-display text-4xl text-ink mb-8">Education</h1>
+      <h1 className="font-display text-4xl text-ink mb-8">
+        Education &amp; Certifications
+      </h1>
 
       <div className="flex flex-col gap-6">
         {education.map((edu, index) => (
@@ -60,6 +68,17 @@ const EducationSection: React.FC = () => {
           </div>
         ))}
       </div>
+
+      <h2 className="font-display text-2xl text-ink mt-10 mb-4">
+        Certifications
+      </h2>
+      <ul className="text-sub leading-relaxed space-y-2">
+        {certifications.map((cert) => (
+          <li className="pl-4 border-l border-line" key={cert}>
+            {cert}
+          </li>
+        ))}
+      </ul>
     </section>
   );
 };
